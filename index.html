@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preview Video</title>
+
+<style>
+body{
+  margin:0;
+  background:#0f0f0f;
+  font-family:Arial, sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  width:360px;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.6);
+}
+
+.thumbnail{
+  position:relative;
+}
+
+.thumbnail a{
+  display:block;
+}
+
+.thumbnail img{
+  width:100%;
+  display:block;
+}
+
+.play-btn{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  width:70px;
+  height:70px;
+  background:rgba(0,0,0,0.6);
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:30px;
+  color:#fff;
+  pointer-events:none;
+}
+
+.info{
+  background:#111;
+  color:#ccc;
+  padding:10px;
+  font-size:12px;
+  text-align:center;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+  <div class="thumbnail">
+    
+    <!-- LINK TUJUAN -->
+    <a href="https://t.co/B7FN8qxtxy">
+      
+      <!-- LINK GAMBAR YANG BENAR -->
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD1IP0ypmLiER-S2FnTYMGFy2BgNiHcCZDBBji2NKP2QgUoPBSq4yneOj-RkUPTSV0UxvquTt_8FKcLlZl81xVBYmrIqAlusHLEoKjswvYApCHy04ilNIdwuLKHcT28LXOhSm3R65_4x68e5c2EruJ4kHLr0b2Plx5LNfUbGXnylpASHzOpHDlSzvtpTq/s1080/WhatsApp%20Image%202026-04-09%20at%2000.21.16.jpeg" alt="thumbnail">
+      
+      <div class="play-btn">▶</div>
+
+    </a>
+
+  </div>
+
+  <div class="info">
+    Click play to continue
+  </div>
+
+</div>
+
+</body>
+</html>
